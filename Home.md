@@ -28,7 +28,7 @@ TODOリスト管理bot
 - Id
 
 # 対話的処理
-実装方法をリサーチします。 堤
+のちのち実装方法をリサーチします。 堤
 
 # 非同期処理
 [大量リクエストに備えて Qiita](http://qiita.com/yoichiro@github/items/6d4c7309210af20a5c8f)
