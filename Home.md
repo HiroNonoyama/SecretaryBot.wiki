@@ -1,5 +1,8 @@
 # 概要
 TODOリスト管理bot
+Flask
+Python
+Mongoでできる？
 
 # 機能
 ## 登録
