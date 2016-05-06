@@ -12,3 +12,17 @@ TODOリスト管理bot
 
 ## アーカイブ
 - 消し方
+
+# モデル
+## Item
+- Title
+- Description
+- DeadLine
+- IsArchived
+- UserId
+- CreatedAt
+- ModifiedAt
+- ArchivedAt
+
+## User
+- Id
